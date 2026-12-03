@@ -1,0 +1,35 @@
+{
+  "files": {
+    "main.css": "/static/css/main.67024d92.css",
+    "main.js": "/static/js/main.6a4e5603.js",
+    "static/media/img7.png": "/static/media/img7.2305483540872ae7de64.png",
+    "static/media/img8.png": "/static/media/img8.c20f1e04ae32432a4c83.png",
+    "static/media/img10.png": "/static/media/img10.d8d3ebf8046a9e42f10c.png",
+    "static/media/img1.png": "/static/media/img1.7e94066312bf76d4f982.png",
+    "static/media/img11.png": "/static/media/img11.c15352e08928e6e3b744.png",
+    "static/media/img5.png": "/static/media/img5.ad2a829d52c7b9a107a3.png",
+    "static/media/img6.png": "/static/media/img6.4e8f78438e8cfd92359b.png",
+    "static/media/img12.png": "/static/media/img12.27d34d3cb826aa1fc2a8.png",
+    "static/media/img9.png": "/static/media/img9.b557ff70b3a0eff1f423.png",
+    "static/media/img3.png": "/static/media/img3.4a465e766e6727d38e96.png",
+    "static/media/img2.png": "/static/media/img2.40fdbdc02faf8da4f942.png",
+    "static/media/endfield.jpg": "/static/media/endfield.eaf72a70848834bffeb2.jpg",
+    "static/media/slotBound.jpg": "/static/media/slotBound.926f79968ada09794733.jpg",
+    "static/media/img4.jpg": "/static/media/img4.3c763f6fda2b0e42af36.jpg",
+    "static/media/galbatain.jpg": "/static/media/galbatain.3c7b6d346e961ae275d1.jpg",
+    "static/media/blueArchive.jpg": "/static/media/blueArchive.87c0f9dc4b0f28441dfa.jpg",
+    "static/media/cyber.jpg": "/static/media/cyber.5168b394b0d10ca7df29.jpg",
+    "static/media/witcher3.jpg": "/static/media/witcher3.f564456122b1f8e4097e.jpg",
+    "static/media/hogwarts.jpg": "/static/media/hogwarts.ca5239eb43ed87719e97.jpg",
+    "static/media/finalfantasy.jpg": "/static/media/finalfantasy.849bc818ca086952038e.jpg",
+    "static/media/phone.png": "/static/media/phone.1d53dc30f191584c73d1.png",
+    "static/media/logo_steam.svg": "/static/media/logo_steam.48436d1a04064dd7b223aca4441fc9f6.svg",
+    "index.html": "/index.html",
+    "main.67024d92.css.map": "/static/css/main.67024d92.css.map",
+    "main.6a4e5603.js.map": "/static/js/main.6a4e5603.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.67024d92.css",
+    "static/js/main.6a4e5603.js"
+  ]
+}
