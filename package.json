@@ -2,7 +2,7 @@
   "name": "steam",
   "version": "0.1.0",
   "private": true,
-  "homepage": "https://kamexs09-spec.github.io/steam/",
+  "homepage": "https://kamexs09-spec.github.io/steam",
   "dependencies": {
     "@testing-library/dom": "^10.4.2",
     "@testing-library/jest-dom": "^6.9.1",
